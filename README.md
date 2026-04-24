@@ -613,6 +613,8 @@ Access the Kubernetes dashboard
 
 [KubeEdge](https://kubeedge.io/en/) is an open source system for extending native containerized application orchestration capabilities to hosts at Edge.It is built upon kubernetes and provides fundamental infrastructure support for network, app. deployment and metadata synchronization between cloud and edge.
 
+[KubeStellar Console](https://console.kubestellar.io/) is an open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI chat for cluster operations, and 20+ CNCF project integrations (Argo, Kyverno, Prometheus, Grafana, Istio, Flux, and more). It is a CNCF Sandbox project.
+
 [Lens](https://k8slens.dev/)  is the most powerful IDE for people who need to deal with Kubernetes clusters on a daily basis. It has support for MacOS, Windows and Linux operating systems.
 
 [kind](https://kind.sigs.k8s.io/) is a tool for running local Kubernetes clusters using Docker container “nodes”. It was primarily designed for testing Kubernetes itself, but may be used for local development or CI.
