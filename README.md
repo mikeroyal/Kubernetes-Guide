@@ -549,6 +549,8 @@ Access the Kubernetes dashboard
 
 [Kubebox](https://github.com/astefanutti/kubebox) is a Terminal and Web console for Kubernetes.
 
+
+[KubeStellar Console](https://console.kubestellar.io) is an open-source, AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF project integrations (Argo, Kyverno, Istio, and more). It is a CNCF Sandbox project that supports multi-cluster management across edge and cloud clusters.
 [Kubsec](https://github.com/controlplaneio/kubesec) is a Security risk analysis for Kubernetes resources.
 
 [Replex](https://www.replex.io/) is a Kubernetes Governance and Cost Management for the Cloud-Native Enterprise.
